@@ -1,13 +1,16 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/muraat0/muraat0/main/assets/header-mobile.jpg" />
-    <img src="./assets/header.jpg" width="100%" alt="Murat Agit Çınar — Software Developer" />
-  </picture>
+  <img src="./assets/header.jpg" width="100%" alt="Murat Agit Çınar — Software Developer" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=muraat0&label=Profil%20G%C3%B6r%C3%BCnt%C3%BClenme&color=1e80ea&style=flat-square" alt="Profil görüntülenme" />
+  <img src="https://img.shields.io/badge/Focus-Backend_%26_Database-1e80ea?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Core-OOP_%26_Clean_Code-0f63c8?style=for-the-badge&logo=codefactor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Building-0147a6?style=for-the-badge&logo=rocket&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=muraat0&label=Profil%20G%C3%B6r%C3%BCnt%C3%BClenme&color=1e80ea&style=flat-square" alt="Profile views" />
 </p>
 
 <br/>
@@ -40,19 +43,19 @@ public class Murat extends Developer {
 <table align="center">
   <tr>
     <td align="center" width="160"><b>⚙️ Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,python,flask,php&theme=dark" alt="Java, Python, Flask, PHP" /></td>
+    <td><img src="https://skillicons.dev/icons?i=java,python,flask,php&theme=dark" /></td>
   </tr>
   <tr>
     <td align="center"><b>🗄️ Veritabanı</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="PostgreSQL, MySQL" /></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" /></td>
   </tr>
   <tr>
     <td align="center"><b>🌐 Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS, JavaScript" /></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" /></td>
   </tr>
   <tr>
     <td align="center"><b>🧰 Araçlar</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" alt="Git, GitHub, VS Code, IntelliJ IDEA" /></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" /></td>
   </tr>
 </table>
 
@@ -86,48 +89,16 @@ public class Murat extends Developer {
 
 <br/>
 
-<!-- ═══════════════════════ PROJELER ═══════════════════════ -->
-## ⭐ Öne Çıkan Projeler
-
-<table width="100%">
-  <tr>
-    <td>
-      <h3><a href="https://github.com/muraat0/MDC-Police-Tablet">🚓 MDC Police Tablet</a></h3>
-      Polis ekipleri için saha operasyon platformu: kişi ve plaka sorgulama, araç ve kullanıcı yönetimi, görev takibi ve raporlama.
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=java,mysql&theme=dark" height="32" alt="Java, MySQL" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3><a href="https://github.com/muraat0/StreamDrop">⬇️ StreamDrop</a></h3>
-      yt-dlp ve FFmpeg ile çalışan yerel medya indirme aracı. SSE ile canlı ilerleme takibi ve dinamik çözünürlük desteği.
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=python,flask,html&theme=dark" height="32" alt="Python, Flask, HTML" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3><a href="https://github.com/muraat0/bolum-yonetim">🎓 Bölüm Yönetim</a></h3>
-      Üniversite bölümleri için akademik yönetim portalı: toplantı, görev, ders yükü, sınav koordinasyonu ve duyurular.
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,js&theme=dark" height="32" alt="Node.js, Express, JavaScript" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
 <!-- ═══════════════════════ İSTATİSTİKLER ═══════════════════════ -->
 ## 📊 GitHub İstatistikleri
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muraat0&theme=github_dark&title_color=1e80ea&text_color=c9d6e8&bg_color=0a121e&border_color=1a3967&icon_color=1e80ea&chart_color=1e80ea" width="100%" alt="Profil detayları ve katkı grafiği" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muraat0&theme=tokyonight" width="100%" alt="Profil Detayları ve Katkı Grafiği" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=muraat0&theme=github_dark&title_color=1e80ea&text_color=c9d6e8&bg_color=0a121e&border_color=1a3967&icon_color=1e80ea&chart_color=1e80ea" width="49%" alt="GitHub istatistikleri" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=muraat0&theme=github_dark&title_color=1e80ea&text_color=c9d6e8&bg_color=0a121e&border_color=1a3967&icon_color=1e80ea&chart_color=1e80ea" width="49%" alt="En çok commit edilen diller" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=muraat0&theme=tokyonight" width="49%" alt="GitHub İstatistikleri" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=muraat0&theme=tokyonight" width="49%" alt="En Çok Commit Edilen Diller" />
 </p>
 
 <br/>
@@ -137,13 +108,13 @@ public class Murat extends Developer {
 
 <p align="center">
   <a href="https://cinarsoftware.com">
-    <img src="https://img.shields.io/badge/cinarsoftware.com-1e80ea?style=for-the-badge&logo=googlechrome&logoColor=white" alt="cinarsoftware.com" />
+    <img src="https://img.shields.io/badge/cinarsoftware.com-1e80ea?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="mailto:muratagitcinar@gmail.com">
-    <img src="https://img.shields.io/badge/E--posta-0f63c8?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta" />
+    <img src="https://img.shields.io/badge/E--posta-0f63c8?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/muraat0">
-    <img src="https://img.shields.io/badge/GitHub-0147a6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-0147a6?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
