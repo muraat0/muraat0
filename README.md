@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:6366f1,100:10b981&height=220&section=header&text=Murat&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Backend%20%26%20Database%20Architecture&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Header" />
+  <img src="./assets/header.jpg" width="100%" alt="Murat Agit Çınar — Software Developer" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=muraat0&label=Profil+Görüntülenme&color=0ea5e9&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=muraat0&label=Profil%20G%C3%B6r%C3%BCnt%C3%BClenme&color=0ea5e9&style=flat-square" alt="Profile views" />
 </p>
 
 <br/>
@@ -99,16 +99,16 @@ public class Murat extends Developer {
 ## 📊 GitHub İstatistikleri
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=muraat0&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=6366f1&count_private=true" alt="GitHub İstatistikleri" height="165" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=muraat0&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="En Çok Kullanılan Diller" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muraat0&theme=tokyonight" width="100%" alt="Profil Detayları ve Katkı Grafiği" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=muraat0&theme=tokyonight&hide_border=true&background=0d1117&ring=6366f1&fire=0ea5e9&currStreakLabel=38bdf8" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=muraat0&theme=tokyonight" width="49%" alt="GitHub İstatistikleri" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=muraat0&theme=tokyonight" width="49%" alt="En Çok Commit Edilen Diller" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muraat0&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=38bdf8&line=6366f1&point=10b981" width="100%" alt="Aktivite Grafiği" />
+  <img src="https://streak-stats.demolab.com/?user=muraat0&theme=tokyonight&hide_border=true&background=1a1b27&ring=6366f1&fire=0ea5e9&currStreakLabel=38bdf8" alt="GitHub Streak" />
 </p>
 
 <br/>
@@ -130,5 +130,5 @@ public class Murat extends Developer {
 
 <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:6366f1,100:0ea5e9&height=120&section=footer" width="100%" alt="Footer" />
+  <img src="./assets/footer.svg" width="100%" alt="" />
 </p>
