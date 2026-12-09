@@ -89,21 +89,25 @@ public class Murat extends Developer {
 <!-- ═══════════════════════ PROJELER ═══════════════════════ -->
 ## ⭐ Öne Çıkan Projeler
 
-<table>
+<table width="100%">
   <tr>
-    <td width="33%" valign="top">
+    <td>
       <h3><a href="https://github.com/muraat0/MDC-Police-Tablet">🚓 MDC Police Tablet</a></h3>
       Polis ekipleri için saha operasyon platformu: kişi ve plaka sorgulama, araç ve kullanıcı yönetimi, görev takibi ve raporlama.
       <br/><br/>
       <img src="https://skillicons.dev/icons?i=java,mysql&theme=dark" height="32" alt="Java, MySQL" />
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td>
       <h3><a href="https://github.com/muraat0/StreamDrop">⬇️ StreamDrop</a></h3>
       yt-dlp ve FFmpeg ile çalışan yerel medya indirme aracı. SSE ile canlı ilerleme takibi ve dinamik çözünürlük desteği.
       <br/><br/>
       <img src="https://skillicons.dev/icons?i=python,flask,html&theme=dark" height="32" alt="Python, Flask, HTML" />
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td>
       <h3><a href="https://github.com/muraat0/bolum-yonetim">🎓 Bölüm Yönetim</a></h3>
       Üniversite bölümleri için akademik yönetim portalı: toplantı, görev, ders yükü, sınav koordinasyonu ve duyurular.
       <br/><br/>
