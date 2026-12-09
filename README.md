@@ -1,6 +1,9 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <p align="center">
-  <img src="./assets/header.jpg" width="100%" alt="Murat Agit Çınar — Software Developer" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/muraat0/muraat0/main/assets/header-mobile.jpg" />
+    <img src="./assets/header.jpg" width="100%" alt="Murat Agit Çınar — Software Developer" />
+  </picture>
 </p>
 
 <p align="center">
