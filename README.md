@@ -21,15 +21,15 @@
 <!-- ═══════════════════════ HAKKIMDA ═══════════════════════ -->
 ## 🧑‍💻 Hakkımda
 
-> **Ölçeklenebilir backend mimarileri, yüksek performanslı veritabanı tasarımları ve modern web çözümleri üretiyorum.**
+> **Java, Python ve Node.js ile masaüstü uygulamaları, Flask ve Express tabanlı web araçları ve ilişkisel veritabanı şemaları geliştiriyorum.**
 
 ```java
 public class Murat extends Developer {
 
     private final String   role      = "Software Developer";
-    private final String   focus     = "Backend & Database Architecture";
-    private final String[] languages = { "Java", "Python", "PHP", "SQL", "JavaScript" };
-    private final String[] databases = { "PostgreSQL", "MySQL" };
+    private final String   focus     = "Backend & Database";
+    private final String[] languages = { "Java", "Python", "JavaScript", "SQL" };
+    private final String[] databases = { "SQL Server", "MySQL / MariaDB" };
 
     @Override
     public String philosophy() {
@@ -46,11 +46,11 @@ public class Murat extends Developer {
 <table align="center">
   <tr>
     <td align="center" width="160"><b>⚙️ Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,python,flask,php&theme=dark" /></td>
+    <td><img src="https://skillicons.dev/icons?i=java,python,flask,nodejs,express&theme=dark" /></td>
   </tr>
   <tr>
     <td align="center"><b>🗄️ Veritabanı</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" /></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql&theme=dark" /></td>
   </tr>
   <tr>
     <td align="center"><b>🌐 Frontend</b></td>
@@ -70,8 +70,8 @@ public class Murat extends Developer {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🗄️ Veritabanı Mühendisliği</h3>
-      SQL optimizasyonu, ilişkisel veritabanı tasarımı, indeksleme stratejileri ve veri yönetimi.
+      <h3>🗄️ Veritabanı</h3>
+      İlişkisel şema tasarımı ve SQL: SQL Server (MDC-Police-Tablet) ve MySQL / MariaDB (hosting-database).
     </td>
     <td width="50%" valign="top">
       <h3>☕ Masaüstü & Otomasyon</h3>
@@ -81,14 +81,26 @@ public class Murat extends Developer {
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 API & Web Panelleri</h3>
-      Flask tabanlı REST API servisleri ve yönetim panelleri.
+      Flask (StreamDrop) ve Node.js / Express (bolum-yonetim) ile REST API'ler ve yönetim panelleri.
     </td>
     <td width="50%" valign="top">
-      <h3>📈 Finansal Veri</h3>
-      Finansal veri akışları, piyasa verisi işleme ve algoritma modelleri.
+      <h3>🖼️ Görüntü İşleme</h3>
+      OpenCV ve Pillow ile statik grafik görsellerini animasyonlu GIF'e çeviren araç (dynamic-chart-animator).
     </td>
   </tr>
 </table>
+
+<br/>
+
+<!-- ═══════════════════════ PROJELER ═══════════════════════ -->
+## 📌 Öne Çıkan Projeler
+
+| Proje | Ne yapıyor | Teknolojiler |
+|---|---|---|
+| [bolum-yonetim](https://github.com/muraat0/bolum-yonetim) | Üniversite bölümleri için toplantı, görev, ders, sınav ve duyuru yönetim portalı | Node.js, Express, Vanilla JS |
+| [StreamDrop](https://github.com/muraat0/StreamDrop) | Video ve ses indirme aracı, canlı ilerleme takibi (SSE) ile | Python, Flask, yt-dlp, FFmpeg |
+| [dynamic-chart-animator](https://github.com/muraat0/dynamic-chart-animator) | Statik grafik görselini soldan sağa açılan GIF animasyonuna çevirir | Python, Flask, OpenCV, Pillow |
+| [MDC-Police-Tablet](https://github.com/muraat0/MDC-Police-Tablet) | Polis tableti arayüz prototipi ve SQL Server şeması | Java Swing, SQL Server |
 
 <br/>
 
